@@ -48,7 +48,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-val CursorBackground = Color(0xFF14120B)
+val CursorBackground = Color(0xFF0A6E2D)
 val CursorForeground = Color(0xFFEDECEC)
 val CursorAccent = Color(0xFFF54E00)
 val CursorCard = Color(0xFF1B1913)
